@@ -34,7 +34,7 @@ if (isset($_POST['submit'])) {
         // 更新した件数を取得する
         $count = $stmt_update->rowCount();
 
-        $message = "商品を{$count}件編集しました。";
+        $message = "書籍を{$count}件編集しました。";
 
         // 商品一覧ページにリダイレクトさせる（同時にmessageパラメータも渡す）
         header("Location: read.php?message={$message}");
@@ -122,10 +122,10 @@ if (isset($_GET['id'])) {
                     <input type="text" id="book_name" name="book_name" value="<?= $book['book_name'] ?>" maxlength="50" required>
 
                     <label for="price">単価</label>
-                    <input type="number" id="price" name="price" value="<?= $product['price'] ?>" min="0" max="100000000" required>
+                    <input type="number" id="price" name="price" value="<?= $book['price'] ?>" min="0" max="100000000" required>
 
                     <label for="stock_quantity">在庫数</label>
-                    <input type="number" id="stock_quantity" name="stock_quantity" value="<?= $product['stock_quantity'] ?>" min="0" max="100000000" required>
+                    <input type="number" id="stock_quantity" name="stock_quantity" value="<?= $book['stock_quantity'] ?>" min="0" max="100000000" required>
 
                     <label for="genre_code">ジャンルコード</label>
                     <select id="genre_code" name="genre_code" required>

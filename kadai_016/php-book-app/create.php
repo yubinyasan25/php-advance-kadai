@@ -38,11 +38,11 @@ if (isset($_POST['submit'])) {
     }
 }
 
-// セレクトボックスの選択肢として設定するため、仕入先コードの配列を取得する
+// セレクトボックスの選択肢として設定するため、コードの配列を取得する
 try {
     $pdo = new PDO($dsn, $user, $password);
 
-    // vendorsテーブルからvendor_codeカラムのデータを取得するためのSQL文を変数$sql_selectに代入する
+    //カラムのデータを取得するためのSQL文を変数$sql_selectに代入する
     $sql_select = 'SELECT genre_code FROM genres';
 
     // SQL文を実行する
